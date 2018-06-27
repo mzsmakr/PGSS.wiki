@@ -23,13 +23,16 @@ If you know the name of the fort/gym: <br />
 Rename to `Fort_Not_whatever.png` where `whatever` is literally whatever you want to put there. You just can't duplicate file names within that directory.
 
 ## process_img ##
-When running `raidscan.py` or `crop.py` (raidscan.py automatically runs crop.py within itself), `crop.py` copies partial screenshots to this directory for processing.
+When running `raidscan.py` or `crop.py` (raidscan.py automatically runs crop.py within itself), `crop.py` copies partial screenshots to this directory for automated processing. <br />
+*No manual intervention is required.*
 
 ## success_img ##
-All images that have successfully been recognized for automated raid reporting. Reference to check fort detection is correct or not.<br />
-*Can be deleted but will be re-populated for image log*
+All images that have successfully been recognized for automated raid reporting. Reference to check fort detection is correct or not. <br />
+*Can be deleted but will be re-populated for image log* <br />
+*No manual intervention is required.*
 
 ## unknown_img ##
 
 ## url_img ##
-All saved fort images after running `downloadfortimg.py`. These images are what's used to compare images against `process_img` directory to find proper gym and/or Pokemon information.
+All saved fort images after running `downloadfortimg.py`. These images are what's used to compare images against `process_img` directory to find proper gym and/or Pokemon information. <br />
+*No manual intervention is required.*

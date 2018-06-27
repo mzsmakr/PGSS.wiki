@@ -5,5 +5,5 @@ This is where all images are saved that PGSS cannot automatically recognize and 
 
 **PokemonImage_##** <br />
 Rename to `Pokemon_Pokedex#.png`. Example: A file named, `PokemonImage_29.png` is of a Regice raid. Rename that file to `Pokemon_387.png`. 387 being the Pokedex number for Regice. <br />
-![Regice nearby raid](https://imgur.com/a/d0wyaeF)
+
 

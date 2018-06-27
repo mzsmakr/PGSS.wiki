@@ -1,4 +1,5 @@
-## need_check_img ##
+## need_check_img ## <br />
+Unused as of 6/26/18. All images that need to be manually check are moved to `not_find_img` now.
 
 ## not_find_img ##
 This is where all images are saved that PGSS cannot automatically recognize and require manual intervention. Image files need to be renamed manually to proper naming schema before running `python3.6 manualsubmit.py`. <br />
@@ -25,7 +26,8 @@ Rename to `Fort_Not_whatever.png` where `whatever` is literally whatever you wan
 When running `raidscan.py` or `crop.py` (raidscan.py automatically runs crop.py within itself), `crop.py` copies partial screenshots to this directory for processing.
 
 ## success_img ##
-All images that have successfully been recognized for automated raid reporting.
+All images that have successfully been recognized for automated raid reporting. Reference to check fort detection is correct or not.<br />
+*Can be deleted but will be re-populated for image log*
 
 ## unknown_img ##
 

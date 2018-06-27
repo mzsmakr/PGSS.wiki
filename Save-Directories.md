@@ -1,4 +1,4 @@
-## need_check_img ## <br />
+## need_check_img  <br />
 Unused as of 6/26/18. All images that need to be manually check are moved to `not_find_img` now.
 
 ## not_find_img ##

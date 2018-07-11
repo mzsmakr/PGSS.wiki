@@ -36,3 +36,5 @@ All images that have successfully been recognized for automated raid reporting. 
 ## url_img ##
 All saved fort images after running `downloadfortimg.py`. These images are what's used to compare images against `process_img` directory to find proper gym and/or Pokemon information. <br />
 *No manual intervention is required.*
+
+## Overall image flow ##

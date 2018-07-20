@@ -43,4 +43,17 @@ Download the latest supported version of VMWare player directly from VMWare here
 ### 7. Edit the VMX File ###
 7.1 Select "Browse"<br />
 7.2 Find the location where `macOS High Sierra Final by Techsviewer.vmdk` got saved to after extracting in step 2.<br />
-7.3 
+7.3 To allow the USB access to the VM you will have to do the following:<br />
+2.) In the .vmx, add:
+
+usb.quirks.device0 = "0xvid:0xpid skip-reset, skip-refresh, skip-setconfig"  
+Replace 0xvid:0xpid by the vid & pid found in `vmware.log. Example:
+
+usb.quirks.device0 = "0x05ac:0x12a8 skip-reset, skip-refresh, skip-setconfig"
+In vmware > Edit virtual machine > USB Controller : USB compatibility : USB 2.0
+Active : Automatically connect new USB Devices
+Active : Show all USB input devices
+Active : Share Bluetooth devices with the virtual Machine
+
+Launch Mac OS and make sure that the mouse is Focus on vmware (or login in Mac OS)<br />
+

@@ -44,7 +44,8 @@ Download the latest supported version of VMWare player directly from VMWare here
 7.1 Select "Browse"<br />
 7.2 Find the location where `macOS High Sierra Final by Techsviewer.vmdk` got saved to after extracting in step 2.<br />
 7.3 To allow the USB access to the VM you will have to do the following:<br />
-2.) In the .vmx, add:
+
+In the .vmx, add:
 
 usb.quirks.device0 = "0xvid:0xpid skip-reset, skip-refresh, skip-setconfig"  
 Replace 0xvid:0xpid by the vid & pid found in `vmware.log. Example:
